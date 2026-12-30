@@ -2,6 +2,11 @@
 # Turn a picture into ASCII art and save it as a text file in colour
 # (ANSI colour codes, so it shows in colour with cat, less -R, or at login).
 # Needs Pillow: pip install pillow
+#
+# Copyright (C) 2026 Sid Choudhuri (m0nde)
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Free software with no warranty: see LICENSE, and NOTICE for the credit to keep:
+# "Based on image-to-fastfetch by Sid Choudhuri (m0nde)"
 
 import os
 import re

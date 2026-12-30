@@ -55,6 +55,10 @@ A text file has no colour of its own. The colour shows in a terminal (`cat`, `le
 - **Dark characters on a light background:** reverse the ramp by adding `[::-1]` after the `RAMP` string.
 - **Contrast:** change the `2.2`; lower is brighter, higher is darker.
 
+## Licence
+
+Copyright (C) 2026 Sid Choudhuri (m0nde). Free software under the GNU GPL version 3 or later ([LICENSE](LICENSE)), with one additional term under section 7(b) ([NOTICE](NOTICE)): anyone who passes on this program or a work based on it must keep the copyright notices and the credit "Based on image-to-fastfetch by Sid Choudhuri (m0nde)". The licence covers the program, not the art you make with it.
+
 ## The code
 
 `image-to-fastfetch.py`:
@@ -64,6 +68,11 @@ A text file has no colour of its own. The colour shows in a terminal (`cat`, `le
 # Turn a picture into ASCII art and save it as a text file in colour
 # (ANSI colour codes, so it shows in colour with cat, less -R, or at login).
 # Needs Pillow: pip install pillow
+#
+# Copyright (C) 2026 Sid Choudhuri (m0nde)
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Free software with no warranty: see LICENSE, and NOTICE for the credit to keep:
+# "Based on image-to-fastfetch by Sid Choudhuri (m0nde)"
 
 import os
 import re
